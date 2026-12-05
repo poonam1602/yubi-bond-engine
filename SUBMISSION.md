@@ -1,26 +1,14 @@
 
 
-\---
+&#x20;Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 
-
-
-\### 2. Fill in `SUBMISSION.md`
-
-Create or open `SUBMISSION.md` in your main folder, and paste this. \*\*Important:\*\* Replace the text inside the `\[ ]` brackets with your actual details!
-
-
-
-```markdown
-
-Submission Header: Problem 1 - High-Precision Bond Pricing Engine
-
-Candidate Name: \[Your Full Name]
+Candidate Name: Poonam Kumari
 
 Institution \& Roll Identifier: \[Your College Name | Your Roll Number]
 
-GitHub Repository Link: \[Your GitHub URL]
+GitHub Repository Link: https://github.com/poonam1602/yubi-bond-engine
 
-Target Commit Hash: \[Your 7-character SHA]
+Target Commit Hash: 6128c3a
 
 
 
