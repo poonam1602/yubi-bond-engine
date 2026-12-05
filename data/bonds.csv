@@ -1,0 +1,6 @@
+bond_id,issue_date,maturity_date,coupon_rate,frequency,settlement_days,day_count,yield_rate,epsilon,demand_shock
+B001,2021-02-08,2026-02-08,0.03,Semiannual,3,Thirty360,0.04,0.5,0.0
+B002,2020-01-15,2030-01-15,0.05,Semiannual,2,Thirty360,0.045,0.5,0.02
+B003,2019-06-01,2024-06-01,0.06,Annual,1,ActualActual,0.05,0.3,-0.01
+B004,2022-03-10,2032-03-10,0.04,Semiannual,3,Thirty360,0.042,0.4,0.015
+B005,2021-11-20,2026-11-20,0.035,Annual,2,ActualActual,0.038,0.6,0.0
